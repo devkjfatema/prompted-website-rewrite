@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prompted — AI for Hospice</title>
+  <meta name="description" content="Prompted is the operational AI layer for hospice documentation. Reduce documentation burden, improve consistency, and reclaim time for patient care." />
+  <meta property="og:title" content="Prompted — AI for Hospice" />
+  <meta property="og:description" content="The AI platform built specifically for hospice teams. Built by hospice physician leaders." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="prompted-styles.css" />
+  <style>
+    @keyframes heroFadeUp {
+      from { opacity: 0; transform: translateY(28px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ═══════════════════ NAVBAR ════════════════════════════════ -->
+<header id="navbar">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="#" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;" class="nav-logo">
+        <div class="nav-logo-icon">P</div>
+        <span class="nav-logo-text">Prompted</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#how-it-works">How It Works</a>
+        <a href="#features">Features</a>
+        <a href="#founder">About</a>
+        <a href="#testimonials">Testimonials</a>
+      </nav>
+      <div class="nav-cta">
+        <a href="#book-demo" class="btn btn-primary btn-sm">Book a Demo</a>
+      </div>
+      <!-- CSS-only hamburger using checkbox -->
+      <input type="checkbox" id="menu-toggle" class="menu-toggle-input" aria-hidden="true" />
+      <label for="menu-toggle" class="hamburger" aria-label="Open menu">
+        <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="3" y1="6"  x2="21" y2="6"/>
+          <line x1="3" y1="12" x2="21" y2="12"/>
+          <line x1="3" y1="18" x2="21" y2="18"/>
+        </svg>
+        <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18"/>
+          <line x1="6"  y1="6" x2="18" y2="18"/>
+        </svg>
+      </label>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile Menu (CSS-only toggle) -->
+<div id="mobile-menu" role="dialog" aria-modal="true">
+  <div class="mobile-menu-inner">
+    <a href="#how-it-works">How It Works</a>
+    <a href="#features">Features</a>
+    <a href="#founder">About</a>
+    <a href="#testimonials">Testimonials</a>
+    <div class="mobile-menu-divider">
+      <a href="#book-demo" class="btn btn-primary btn-full" style="margin-top:0;">Book a Demo</a>
+    </div>
+  </div>
+</div>
+<!-- Overlay to close menu -->
+<label for="menu-toggle" class="mobile-overlay"></label>
+
+
+<!-- ═══════════════════ HERO ══════════════════════════════════ -->
+<section id="hero">
+  <div class="hero-bg">
+    <img
+      src="https://media.base44.com/images/public/6a05de9e4cb0cd5bc70e2ad9/a111aa19f_generated_a2e65baa.png"
+      alt="Hospice nurse caring for a patient in warm, natural light"
+      onerror="this.style.display='none';this.parentElement.style.background='linear-gradient(135deg,#0F2A44 0%,#1F4E79 100%)'"
+    />
+    <div class="hero-overlay-r"></div>
+    <div class="hero-overlay-b"></div>
+  </div>
+  <div class="hero-content container">
+    <div class="hero-inner">
+      <div class="eyebrow hero-eyebrow">
+        <div class="line"></div>
+        <span>AI for Hospice</span>
+      </div>
+      <h1 class="hero-h1">
+        The AI platform built specifically for <em>hospice teams.</em>
+      </h1>
+      <p class="hero-sub">
+        Reduce documentation burden, improve consistency, support compliance, and reclaim time for patient care — without replacing your EMR or disrupting workflows.
+      </p>
+      <div class="hero-ctas">
+        <a href="#book-demo" class="btn btn-primary">
+          Book a Demo
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+        <a href="#video" class="btn btn-outline">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="5,3 19,12 5,21"/></svg>
+          Watch 2-Min Overview
+        </a>
+      </div>
+      <p class="hero-trust">Built by hospice physician leaders. Designed for real hospice workflows.</p>
+    </div>
+  </div>
+  <div class="scroll-indicator">
+    <div class="scroll-mouse"><div class="scroll-dot"></div></div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════ WHY THIS EXISTS ═══════════════════════ -->
+<section id="how-it-works" class="section bg-alabaster">
+  <div class="container">
+    <div class="why-grid">
+      <!-- Founder image -->
+      <div class="fade-up">
+        <div class="why-img-wrap">
+          <img
+            src="https://media.base44.com/images/public/6a05de9e4cb0cd5bc70e2ad9/bb9ca044f_generated_1cd4fad3.png"
+            alt="Dr. Jay — Founder and Hospice Medical Director"
+            onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22420%22 height=%22560%22%3E%3Crect fill=%22%23e8f1fa%22 width=%22420%22 height=%22560%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 font-family=%22serif%22 font-size=%2224%22 fill=%22%233A6EA5%22%3EDr. Jay%3C/text%3E%3C/svg%3E'"
+          />
+          <div class="why-img-overlay"></div>
+          <div class="why-img-caption">
+            <div class="caption-card">
+              <p class="caption-name">Dr. Jay</p>
+              <p class="caption-title">Founder &amp; Hospice Medical Director</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Copy -->
+      <div>
+        <div class="eyebrow why-eyebrow fade-up" style="margin-bottom:16px;">
+          <div class="line"></div>
+          <span>Why This Exists</span>
+        </div>
+        <h2 class="why-h2 fade-up d1">Hospice teams do not need another generic AI tool.</h2>
+        <p class="why-copy fade-up d2">Most AI tools were not built for hospice. They do not understand:</p>
+        <ul class="pain-list fade-up d3">
+          <li class="pain-item"><div class="pain-dot"></div>CTIs</li>
+          <li class="pain-item"><div class="pain-dot"></div>Recertifications</li>
+          <li class="pain-item"><div class="pain-dot"></div>Face-to-face encounters</li>
+          <li class="pain-item"><div class="pain-dot"></div>Survey readiness</li>
+          <li class="pain-item"><div class="pain-dot"></div>Interdisciplinary documentation</li>
+          <li class="pain-item"><div class="pain-dot"></div>Eligibility language</li>
+          <li class="pain-item"><div class="pain-dot"></div>Operational oversight</li>
+        </ul>
+        <p class="why-copy fade-up d4">
+          Prompted was built specifically for hospice operations by physician and operational leadership who understand the reality of compliance pressure, staffing strain, and documentation inconsistency.
+        </p>
+        <a href="#features" class="link-arrow fade-up d5">
+          See how hospice teams are using Prompted
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════ VIDEO ═════════════════════════════════ -->
+<section id="video" class="section bg-light">
+  <div class="container">
+    <div class="section-header fade-up">
+      <div class="eyebrow eyebrow-center" style="margin-bottom:16px;">
+        <div class="line" style="background:var(--sage);"></div>
+        <span style="color:var(--sage);">Overview</span>
+        <div class="line" style="background:var(--sage);"></div>
+      </div>
+      <h2 class="section-title">See Prompted in under 2 minutes</h2>
+      <p class="section-sub">A quick look at how hospice teams are using AI to reduce documentation burden and improve operational consistency.</p>
+    </div>
+
+    <!-- CSS-only video modal using :target -->
+    <div class="video-wrap fade-up d1">
+      <div class="video-box">
+        <img
+          src="https://media.base44.com/images/public/6a05de9e4cb0cd5bc70e2ad9/7f80031cd_generated_2f422d56.png"
+          alt="Hospice team collaboration"
+          onerror="this.onerror=null;this.style.opacity='0.3'"
+        />
+        <div class="video-overlay"></div>
+        <a href="#video-modal" class="play-btn" aria-label="Play video">
+          <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="5,3 19,12 5,21"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <!-- Video Modal (CSS :target trick) -->
+    <div id="video-modal" class="video-modal-backdrop">
+      <div class="video-modal-box">
+        <a href="#video" class="video-modal-close" aria-label="Close video">&times;</a>
+        <div class="video-modal-inner">
+          <!-- Replace src with your actual YouTube/Vimeo embed URL -->
+          <iframe
+            src="about:blank"
+            data-src="https://www.youtube.com/embed/dQw4w9WgXcQ?autoplay=1"
+            title="Prompted Overview Video"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen
+          ></iframe>
+          <div class="video-placeholder">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polygon points="10,8 16,12 10,16" fill="currentColor" stroke="none"/></svg>
+            <p>Video coming soon</p>
+            <span>Contact us for a live demo instead</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="video-cta fade-up d2">
+      <a href="#book-demo" class="btn btn-primary">Book a Live Demo</a>
+      <p class="video-cta-note">Prefer a live walkthrough? Speak directly with our founder and Hospice Medical Director.</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════ PROBLEMS ══════════════════════════════ -->
+<section id="problems" class="section bg-alabaster">
+  <div class="container">
+    <div class="section-header fade-up">
+      <h2 class="section-title">If you lead a hospice, this probably<br class="hide-mobile" /> sounds familiar.</h2>
+    </div>
+    <div class="problems-grid">
+      <div class="card problem-card fade-up">
+        <div class="problem-icon-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        </div>
+        <h3 class="problem-title">Your team documents differently across clinicians</h3>
+        <p class="problem-desc">Even strong teams struggle with consistency when there is no structured system guiding documentation.</p>
+      </div>
+      <div class="card problem-card fade-up d1">
+        <div class="problem-icon-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/><rect x="9" y="3" width="6" height="4" rx="2"/><path d="m9 12 2 2 4-4"/></svg>
+        </div>
+        <h3 class="problem-title">Leadership is still manually reviewing charts</h3>
+        <p class="problem-desc">Administrators and clinical leaders are spending hours checking documentation quality instead of focusing on operations.</p>
+      </div>
+      <div class="card problem-card fade-up d2">
+        <div class="problem-icon-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+        </div>
+        <h3 class="problem-title">Survey readiness becomes reactive</h3>
+        <p class="problem-desc">Documentation issues often surface right before review instead of being handled proactively.</p>
+      </div>
+      <div class="card problem-card fade-up d3">
+        <div class="problem-icon-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="8.5" cy="7" r="4"/><line x1="23" y1="11" x2="17" y2="11"/></svg>
+        </div>
+        <h3 class="problem-title">Your best clinicians carry the documentation quality</h3>
+        <p class="problem-desc">And when they leave, the structure leaves with them.</p>
+      </div>
+    </div>
+    <div class="problems-footer fade-up">
+      <div class="problems-footer-inner">
+        <p>Hospice documentation problems are rarely about effort.</p>
+        <p>They are usually about <strong>consistency, structure, and operational visibility.</strong></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════ WHAT PROMPTED IS ═════════════════════ -->
+<section id="what" class="section bg-light">
+  <div class="container">
+    <div class="what-grid">
+      <!-- Platform image -->
+      <div class="what-img-outer fade-up">
+        <div class="what-img-wrap">
+          <img
+            src="https://media.base44.com/images/public/6a05de9e4cb0cd5bc70e2ad9/6aa3647ce_generated_dee02685.png"
+            alt="Prompted platform interface showing hospice documentation dashboard"
+            onerror="this.onerror=null;this.style.opacity='0.4'"
+          />
+        </div>
+        <div class="emr-badge">
+          <p>Works with your</p>
+          <p>Existing EMR</p>
+        </div>
+      </div>
+      <!-- Copy -->
+      <div class="what-copy">
+        <div class="eyebrow what-eyebrow fade-up" style="margin-bottom:16px;">
+          <div class="line"></div>
+          <span>The Platform</span>
+        </div>
+        <h2 class="what-h2 fade-up d1">The operational AI layer for hospice documentation.</h2>
+        <p class="what-sub fade-up d2">Not just note generation. Structured oversight for how documentation is created across your organization.</p>
+        <div class="capabilities-grid fade-up d3">
+          <div class="cap-item"><div class="cap-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div><span>CTIs</span></div>
+          <div class="cap-item"><div class="cap-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div><span>Face-to-face documentation</span></div>
+          <div class="cap-item"><div class="cap-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div><span>IDT summaries</span></div>
+          <div class="cap-item"><div class="cap-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div><span>Nurse visit notes</span></div>
+          <div class="cap-item"><div class="cap-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div><span>Template enforcement</span></div>
+          <div class="cap-item"><div class="cap-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div><span>Documentation consistency</span></div>
+          <div class="cap-item"><div class="cap-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div><span>Eligibility alignment</span></div>
+          <div class="cap-item"><div class="cap-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div><span>Workflow standardization</span></div>
+        </div>
+        <div class="emr-note fade-up d4">
+          <p>Prompted works alongside your existing systems. It does not replace your EMR. It helps standardize how documentation is created inside your workflows.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════ FEATURES ══════════════════════════════ -->
+<section id="features" class="section bg-alabaster">
+  <div class="container">
+    <div class="section-header fade-up">
+      <div class="eyebrow eyebrow-center" style="margin-bottom:16px;">
+        <div class="line" style="background:var(--sage);"></div>
+        <span style="color:var(--sage);">Features</span>
+        <div class="line" style="background:var(--sage);"></div>
+      </div>
+      <h2 class="section-title">Built for how hospice actually works.</h2>
+      <p class="section-sub">Every feature tied directly to the operational challenges hospice teams face every day.</p>
+    </div>
+    <div class="features-grid">
+      <div class="card feature-card fade-up">
+        <div class="feature-icon-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+        </div>
+        <h3 class="feature-title">CTI Generation</h3>
+        <p class="feature-desc">Generate structured certification documentation faster.</p>
+      </div>
+      <div class="card feature-card fade-up d1">
+        <div class="feature-icon-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        </div>
+        <h3 class="feature-title">Face-to-Face Documentation</h3>
+        <p class="feature-desc">Support eligibility alignment with structured narratives.</p>
+      </div>
+      <div class="card feature-card fade-up d2">
+        <div class="feature-icon-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        </div>
+        <h3 class="feature-title">IDT Documentation</h3>
+        <p class="feature-desc">Keep interdisciplinary discussions organized and consistent.</p>
+      </div>
+      <div class="card feature-card fade-up d3">
+        <div class="feature-icon-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+        </div>
+        <h3 class="feature-title">Template Governance</h3>
+        <p class="feature-desc">Deploy standardized documentation structures across teams.</p>
+      </div>
+      <div class="card feature-card fade-up d4">
+        <div class="feature-icon-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </div>
+        <h3 class="feature-title">Audit Readiness</h3>
+        <p class="feature-desc">Improve defensibility and reduce last-minute corrections.</p>
+      </div>
+      <div class="card feature-card fade-up d5">
+        <div class="feature-icon-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+        </div>
+        <h3 class="feature-title">Operational Oversight</h3>
+        <p class="feature-desc">Gain visibility into documentation quality without manually reviewing every chart.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════ RESULTS ═══════════════════════════════ -->
+<section id="results" class="section bg-dark">
+  <div class="results-glow-r"></div>
+  <div class="results-glow-l"></div>
+  <div class="container" style="position:relative;">
+    <div class="results-header fade-up">
+      <div class="eyebrow eyebrow-center results-eyebrow" style="margin-bottom:16px;">
+        <div class="line"></div>
+        <span>Results</span>
+        <div class="line"></div>
+      </div>
+      <h2 class="results-title">What hospice teams notice first.</h2>
+    </div>
+    <div class="metrics-grid">
+      <div class="metric fade-up">
+        <div class="metric-icon-wrap metric-icon-blue">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+        </div>
+        <p class="metric-stat">80%</p>
+        <p class="metric-label-sub">Reduction in</p>
+        <p class="metric-label">manual chart review</p>
+      </div>
+      <div class="metric fade-up d1">
+        <div class="metric-icon-wrap metric-icon-sage">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+        </div>
+        <p class="metric-stat">3×</p>
+        <p class="metric-label-sub">More</p>
+        <p class="metric-label">consistent documentation</p>
+      </div>
+      <div class="metric fade-up d2">
+        <div class="metric-icon-wrap metric-icon-orange">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        </div>
+        <p class="metric-stat">2 hrs</p>
+        <p class="metric-label-sub">Saved daily per</p>
+        <p class="metric-label">clinician on documentation</p>
+      </div>
+    </div>
+    <div class="results-quote fade-up">
+      <div class="results-divider"></div>
+      <p>"Most teams do not realize how much operational time is being lost to documentation inconsistency until they finally have structure around it."</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════ TESTIMONIALS ══════════════════════════ -->
+<section id="testimonials" class="section bg-light">
+  <div class="container">
+    <div class="section-header fade-up">
+      <div class="eyebrow eyebrow-center" style="margin-bottom:16px;">
+        <div class="line" style="background:var(--sage);"></div>
+        <span style="color:var(--sage);">Testimonials</span>
+        <div class="line" style="background:var(--sage);"></div>
+      </div>
+      <h2 class="section-title">Trusted by hospice teams.</h2>
+    </div>
+    <div class="testimonials-grid">
+      <div class="card testi-card fade-up">
+        <div class="testi-quote-mark">"</div>
+        <p class="testi-text">"We stopped rewriting CTIs every week. Prompted gave us the structure we needed without adding another system to learn."</p>
+        <div class="testi-attribution">
+          <div class="testi-avatar testi-avatar-1">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+          </div>
+          <div>
+            <p class="testi-author">Sarah M.</p>
+            <p class="testi-role-tag">Clinical Director</p>
+            <p class="testi-org">Multi-site Hospice Organization</p>
+          </div>
+        </div>
+      </div>
+      <div class="card testi-card fade-up d1">
+        <div class="testi-quote-mark">"</div>
+        <p class="testi-text">"Survey prep became dramatically less stressful. Documentation consistency improved across the entire team within weeks."</p>
+        <div class="testi-attribution">
+          <div class="testi-avatar testi-avatar-2">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+          </div>
+          <div>
+            <p class="testi-author">James R.</p>
+            <p class="testi-role-tag">Director of Operations</p>
+            <p class="testi-org">Regional Hospice Provider</p>
+          </div>
+        </div>
+      </div>
+      <div class="card testi-card fade-up d2">
+        <div class="testi-quote-mark">"</div>
+        <p class="testi-text">"For the first time, our documentation quality doesn't depend on which clinician is charting. That alone changed everything."</p>
+        <div class="testi-attribution">
+          <div class="testi-avatar testi-avatar-3">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+          </div>
+          <div>
+            <p class="testi-author">Linda K.</p>
+            <p class="testi-role-tag">Hospice Administrator</p>
+            <p class="testi-org">Community-Based Hospice</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════ FOUNDER ═══════════════════════════════ -->
+<section id="founder" class="section bg-alabaster">
+  <div class="founder-glow"></div>
+  <div class="container" style="position:relative;">
+    <div class="founder-inner">
+      <div class="eyebrow founder-eyebrow fade-up" style="margin-bottom:24px;">
+        <div class="line"></div>
+        <span>From Our Founder</span>
+      </div>
+      <div class="fade-up d1">
+        <h2 class="founder-quote">
+          "We did not build Prompted because we saw a market opportunity. We built it because we lived inside the problem."
+        </h2>
+        <div class="founder-body">
+          <p>As a Hospice Medical Director, I watched documentation inconsistency create real operational consequences — for teams, for compliance, for patient care quality.</p>
+          <p>The problem was never the clinicians. It was the lack of structured systems supporting how they document. Every AI tool on the market was either too generic or too disconnected from how hospice actually operates.</p>
+          <p>Prompted exists to change that. Not by replacing clinical judgment, but by giving hospice teams the operational structure they deserve.</p>
+        </div>
+      </div>
+      <div class="founder-attribution fade-up d2">
+        <div class="founder-avatar">
+          <img
+            src="https://media.base44.com/images/public/6a05de9e4cb0cd5bc70e2ad9/bb9ca044f_generated_1cd4fad3.png"
+            alt="Dr. Jay — Founder"
+            onerror="this.onerror=null;this.style.display='none';this.parentElement.querySelector('.avatar-fallback').style.display='flex'"
+          />
+          <div class="avatar-fallback">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+          </div>
+        </div>
+        <div>
+          <p class="founder-name">Dr. Jay</p>
+          <p class="founder-role">Founder &amp; Hospice Medical Director, Prompted</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════ PRICING ═══════════════════════════════ -->
+<section id="pricing" class="section bg-light">
+  <div class="container">
+    <div class="section-header fade-up">
+      <div class="eyebrow eyebrow-center" style="margin-bottom:16px;">
+        <div class="line" style="background:var(--sage);"></div>
+        <span style="color:var(--sage);">Pricing</span>
+        <div class="line" style="background:var(--sage);"></div>
+      </div>
+      <h2 class="section-title">Simple, transparent pricing.</h2>
+      <p class="section-sub">No surprise fees. No long-term contracts required. Pricing designed for hospice organizations of every size.</p>
+    </div>
+    <div class="pricing-card-wrap fade-up d1">
+      <div class="card pricing-card">
+        <div class="pricing-accent-bar"></div>
+        <p class="pricing-label">For Hospice Teams</p>
+        <div class="pricing-price">Custom</div>
+        <p class="pricing-price-note">Tailored to your organization's size and needs</p>
+        <div class="pricing-features">
+          <div class="pricing-feat-item"><div class="pricing-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div><span>Unlimited documentation support</span></div>
+          <div class="pricing-feat-item"><div class="pricing-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div><span>All hospice documentation types</span></div>
+          <div class="pricing-feat-item"><div class="pricing-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div><span>Template governance tools</span></div>
+          <div class="pricing-feat-item"><div class="pricing-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div><span>Operational oversight dashboard</span></div>
+          <div class="pricing-feat-item"><div class="pricing-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div><span>Dedicated onboarding support</span></div>
+          <div class="pricing-feat-item"><div class="pricing-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div><span>Works with your existing EMR</span></div>
+        </div>
+        <a href="#book-demo" class="btn btn-primary btn-full">
+          Get a Custom Quote
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+        <p class="pricing-note">No credit card required. Start with a conversation.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════ BOOK DEMO ═════════════════════════════ -->
+<section id="book-demo" class="section bg-alabaster">
+  <div class="demo-glow"></div>
+  <div class="container" style="position:relative;">
+    <div class="demo-grid">
+      <!-- Copy side -->
+      <div>
+        <div class="eyebrow demo-eyebrow fade-up" style="margin-bottom:16px;">
+          <div class="line"></div>
+          <span>Get Started</span>
+        </div>
+        <h2 class="demo-h2 fade-up d1">Book a physician-led demo.</h2>
+        <p class="demo-sub fade-up d2">
+          See how Prompted helps hospice teams reduce documentation burden and improve operational consistency — in a live walkthrough with our founder and Hospice Medical Director.
+        </p>
+        <div class="demo-benefits fade-up d3">
+          <div class="demo-benefit">
+            <div class="demo-benefit-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div>
+            <span>No commitment required</span>
+          </div>
+          <div class="demo-benefit">
+            <div class="demo-benefit-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div>
+            <span>Personalized to your organization</span>
+          </div>
+          <div class="demo-benefit">
+            <div class="demo-benefit-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div>
+            <span>Speak directly with clinical leadership</span>
+          </div>
+        </div>
+      </div>
+      <!-- Form side — pure HTML form, no JS needed for basic display -->
+      <div class="fade-up d2">
+        <div class="card demo-form-card">
+          <h3 class="form-title">Request a Demo</h3>
+          <p class="form-subtitle">We'll respond within one business day.</p>
+          <form id="demo-form" action="#" method="post" novalidate>
+            <div class="form-group">
+              <label class="form-label" for="field-name">Your Name</label>
+              <input class="form-input" id="field-name" name="name" type="text" placeholder="Dr. Jane Smith" autocomplete="name" required />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="field-email">Your Email</label>
+              <input class="form-input" id="field-email" name="email" type="email" placeholder="jane@hospice.org" autocomplete="email" required />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="field-org">Hospice Organization</label>
+              <input class="form-input" id="field-org" name="organization" type="text" placeholder="Sunrise Hospice Care" required />
+            </div>
+            <button type="submit" class="btn-submit" id="submit-btn">
+              <span id="submit-label">Book My Demo</span>
+              <svg id="submit-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              <div id="submit-spinner" class="spinner" style="display:none;"></div>
+            </button>
+          </form>
+          <p class="form-note">No credit card required.</p>
+        </div>
+
+        <!-- Success state (shown by JS) -->
+        <div id="demo-success" class="card demo-success" style="display:none;">
+          <div class="success-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          </div>
+          <h3 class="success-title">Thank you, <span id="success-name"></span>.</h3>
+          <p class="success-body">We will be in touch within 24 hours to schedule your personalized demo.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════ FOOTER ════════════════════════════════ -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <div class="footer-logo-icon">P</div>
+          <span class="footer-logo-text">Prompted</span>
+        </div>
+        <p class="footer-tagline">The operational AI layer for hospice documentation. Built by physician leaders for hospice teams.</p>
+      </div>
+      <div>
+        <h4 class="footer-col-title">Navigation</h4>
+        <ul class="footer-links">
+          <li><a href="#how-it-works">How It Works</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="footer-col-title">Company</h4>
+        <ul class="footer-links">
+          <li><a href="#founder">About Us</a></li>
+          <li><a href="#book-demo">Book a Demo</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="footer-col-title">Get in Touch</h4>
+        <p class="footer-contact-note">Ready to see Prompted in action?</p>
+        <a href="#book-demo" class="footer-contact-link">Book a Demo →</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">© <span id="footer-year">2025</span> Prompted. All rights reserved.</p>
+      <div class="footer-legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+<!-- ═══════════════════ JAVASCRIPT (Progressive Enhancement) ══ -->
+<script>
+  /* ── Footer year ── */
+  document.getElementById('footer-year').textContent = new Date().getFullYear();
+
+  /* ── Sticky navbar (CSS handles transparency; JS adds .scrolled class) ── */
+  const navbar = document.getElementById('navbar');
+  function updateNav() {
+    navbar.classList.toggle('scrolled', window.scrollY > 40);
+  }
+  window.addEventListener('scroll', updateNav, { passive: true });
+  updateNav();
+
+  /* ── Mobile menu: close when a link is clicked (CSS handles open/close) ── */
+  document.querySelectorAll('#mobile-menu a').forEach(link => {
+    link.addEventListener('click', () => {
+      document.getElementById('menu-toggle').checked = false;
+      document.body.style.overflow = '';
+    });
+  });
+  document.getElementById('menu-toggle').addEventListener('change', function() {
+    document.body.style.overflow = this.checked ? 'hidden' : '';
+  });
+
+  /* ── Smooth scroll for all anchor links ── */
+  document.querySelectorAll('a[href^="#"]').forEach(link => {
+    link.addEventListener('click', e => {
+      const href = link.getAttribute('href');
+      if (href === '#video-modal' || href === '#video') return; // let modal work
+      const target = document.querySelector(href);
+      if (target) {
+        e.preventDefault();
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    });
+  });
+
+  /* ── Scroll-triggered fade-up animations ── */
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+  document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+
+  /* ── Hero staggered entrance ── */
+  document.querySelectorAll('#hero .hero-inner > *').forEach((el, i) => {
+    el.style.animation = `heroFadeUp 0.9s cubic-bezier(.16,1,.3,1) ${0.2 + i * 0.18}s both`;
+  });
+
+  /* ── Video modal: load iframe src only when opened ── */
+  const videoModal = document.getElementById('video-modal');
+  const iframe = videoModal ? videoModal.querySelector('iframe') : null;
+  window.addEventListener('hashchange', () => {
+    if (iframe) {
+      if (location.hash === '#video-modal') {
+        iframe.src = iframe.dataset.src || '';
+      } else {
+        iframe.src = 'about:blank';
+      }
+    }
+  });
+
+  /* ── Demo form submission ── */
+  const demoForm    = document.getElementById('demo-form');
+  const successEl   = document.getElementById('demo-success');
+  const successName = document.getElementById('success-name');
+  const submitBtn   = document.getElementById('submit-btn');
+  const submitLabel = document.getElementById('submit-label');
+  const submitArrow = document.getElementById('submit-arrow');
+  const submitSpinner = document.getElementById('submit-spinner');
+
+  if (demoForm) {
+    demoForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const name  = document.getElementById('field-name').value.trim();
+      const email = document.getElementById('field-email').value.trim();
+      const org   = document.getElementById('field-org').value.trim();
+
+      /* Basic validation */
+      const emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+      if (!name || !emailOk || !org) {
+        [
+          { val: name,    el: document.getElementById('field-name') },
+          { val: emailOk, el: document.getElementById('field-email') },
+          { val: org,     el: document.getElementById('field-org') },
+        ].forEach(({ val, el }) => {
+          el.style.borderColor = val ? '' : 'var(--error)';
+          el.style.boxShadow   = val ? '' : '0 0 0 3px rgba(220,38,38,.12)';
+        });
+        return;
+      }
+
+      /* Reset field styles */
+      ['field-name','field-email','field-org'].forEach(id => {
+        const el = document.getElementById(id);
+        el.style.borderColor = '';
+        el.style.boxShadow   = '';
+      });
+
+      /* Loading state */
+      submitBtn.disabled = true;
+      submitLabel.style.display  = 'none';
+      submitArrow.style.display  = 'none';
+      submitSpinner.style.display = '';
+
+      await new Promise(r => setTimeout(r, 1100));
+
+      /* Show success */
+      successName.textContent = name;
+      demoForm.closest('.card').style.display = 'none';
+      successEl.style.display = '';
+    });
+
+    /* Live clear error on input */
+    ['field-name','field-email','field-org'].forEach(id => {
+      document.getElementById(id).addEventListener('input', function() {
+        this.style.borderColor = '';
+        this.style.boxShadow   = '';
+      });
+    });
+  }
+</script>
+
+</body>
+</html>
